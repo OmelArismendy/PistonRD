@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="catalogo.xslt"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo>
+
+  <repuesto id="R001" categoria="Motor">
+    <nombre>Pistón Forjado 4 Cilindros</nombre>
+    <marca>Federal-Mogul</marca>
+    <precio moneda="DOP">4500.00</precio>
+    <existencia>25</existencia>
+    <compatibilidad>Toyota Corolla 1.8L · Honda Civic 1.8L</compatibilidad>
+    <descripcion>Pistón forjado en aluminio de alta resistencia, diseñado para soportar altas temperaturas y presiones de compresión.</descripcion>
+    <icono>piston</icono>
+  </repuesto>
+
+  <repuesto id="R002" categoria="Empaques">
+    <nombre>Kit de Empacaduras de Motor</nombre>
+    <marca>Victor Reinz</marca>
+    <precio moneda="DOP">2800.00</precio>
+    <existencia>40</existencia>
+    <compatibilidad>Nissan Sentra 1.6L · Nissan Versa 1.6L</compatibilidad>
+    <descripcion>Juego completo de empacaduras (culata, cárter y tapa de válvulas) para reconstrucción total del motor.</descripcion>
+    <icono>empacadura</icono>
+  </repuesto>
+
+  <repuesto id="R003" categoria="Lubricación">
+    <nombre>Bomba de Aceite</nombre>
+    <marca>Melling</marca>
+    <precio moneda="DOP">3200.00</precio>
+    <existencia>8</existencia>
+    <compatibilidad>Chevrolet Aveo 1.6L · Chevrolet Spark 1.4L</compatibilidad>
+    <descripcion>Bomba de aceite de engranajes que garantiza presión constante de lubricación en todo el rango de revoluciones.</descripcion>
+    <icono>bomba</icono>
+  </repuesto>
+
+  <repuesto id="R004" categoria="Distribución">
+    <nombre>Árbol de Levas de Admisión</nombre>
+    <marca>Melling</marca>
+    <precio moneda="DOP">6100.00</precio>
+    <existencia>12</existencia>
+    <compatibilidad>Hyundai Elantra 2.0L · Kia Forte 2.0L</compatibilidad>
+    <descripcion>Árbol de levas mecanizado con precisión para un cierre y apertura óptimos de las válvulas.</descripcion>
+    <icono>arbol</icono>
+  </repuesto>
+
+  <repuesto id="R005" categoria="Encendido">
+    <nombre>Juego de Bujías de Iridio (x4)</nombre>
+    <marca>NGK</marca>
+    <precio moneda="DOP">1950.00</precio>
+    <existencia>60</existencia>
+    <compatibilidad>Universal — motores 1.4L a 2.0L de 4 cilindros</compatibilidad>
+    <descripcion>Bujías de electrodo de iridio que mejoran el encendido y reducen el consumo de combustible.</descripcion>
+    <icono>bujia</icono>
+  </repuesto>
+
+  <repuesto id="R006" categoria="Filtración">
+    <nombre>Filtro de Aceite</nombre>
+    <marca>Fram</marca>
+    <precio moneda="DOP">350.00</precio>
+    <existencia>3</existencia>
+    <compatibilidad>Toyota Corolla · Toyota Yaris · Toyota RAV4</compatibilidad>
+    <descripcion>Filtro de aceite de rosca directa con válvula anti-retorno, recomendado en cada cambio de aceite.</descripcion>
+    <icono>filtro</icono>
+  </repuesto>
+
+  <repuesto id="R007" categoria="Distribución">
+    <nombre>Kit de Correa de Distribución</nombre>
+    <marca>Gates</marca>
+    <precio moneda="DOP">3750.00</precio>
+    <existencia>18</existencia>
+    <compatibilidad>Honda CR-V 2.4L · Honda Accord 2.4L</compatibilidad>
+    <descripcion>Kit completo con correa, tensor y polea guía para el reemplazo preventivo del sistema de distribución.</descripcion>
+    <icono>correa</icono>
+  </repuesto>
+
+  <repuesto id="R008" categoria="Enfriamiento">
+    <nombre>Radiador de Aluminio</nombre>
+    <marca>Denso</marca>
+    <precio moneda="DOP">5400.00</precio>
+    <existencia>0</existencia>
+    <compatibilidad>Mitsubishi Lancer 2.0L · Mitsubishi Outlander 2.4L</compatibilidad>
+    <descripcion>Radiador de núcleo de aluminio y tanques plásticos, con capacidad de enfriamiento superior al original.</descripcion>
+    <icono>radiador</icono>
+  </repuesto>
+
+</catalogo>

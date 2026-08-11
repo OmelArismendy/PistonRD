@@ -1,0 +1,31 @@
+<!-- =========================================================
+     PISTÓN RD — DTD para el catálogo de repuestos de motor
+     Valida la estructura de data/datos.xml
+     ========================================================= -->
+
+<!ELEMENT catalogo (repuesto+)>
+
+<!ELEMENT repuesto (nombre, marca, precio, existencia, compatibilidad, descripcion, icono)>
+<!ATTLIST repuesto
+    id        ID    #REQUIRED
+    categoria CDATA #REQUIRED
+>
+
+<!ELEMENT nombre (#PCDATA)>
+
+<!ELEMENT marca (#PCDATA)>
+
+<!ELEMENT precio (#PCDATA)>
+<!ATTLIST precio
+    moneda CDATA "DOP"
+>
+
+<!ELEMENT existencia (#PCDATA)>
+
+<!ELEMENT compatibilidad (#PCDATA)>
+
+<!ELEMENT descripcion (#PCDATA)>
+
+<!-- Identificador del ícono SVG a usar: piston | empacadura | bomba |
+     arbol | bujia | filtro | correa | radiador (ver sprite en catalog.html) -->
+<!ELEMENT icono (#PCDATA)>
